@@ -1,0 +1,31 @@
+body {
+  background-color: #f8f9fa;
+}
+
+.navbar .nav-link.active {
+  color: #ffc107;
+  font-weight: 700;
+}
+
+.affiche {
+  aspect-ratio: 11 / 10;
+  object-fit: cover;
+}
+
+.btn-danger {
+  --bs-btn-bg: #c81e43;
+  --bs-btn-border-color: #c81e43;
+  --bs-btn-hover-bg: #a81938;
+  --bs-btn-hover-border-color: #a81938;
+  --bs-btn-active-bg: #a81938;
+  --bs-btn-active-border-color: #a81938;
+}
+
+.btn-outline-danger {
+  --bs-btn-color: #c81e43;
+  --bs-btn-border-color: #c81e43;
+  --bs-btn-hover-bg: #c81e43;
+  --bs-btn-hover-border-color: #c81e43;
+  --bs-btn-active-bg: #c81e43;
+  --bs-btn-active-border-color: #c81e43;
+}
